@@ -34,3 +34,5 @@ main,footer{width:calc(100% - 48px);max-width:820px;margin-left:auto;margin-righ
 @media(max-width:900px){html{scroll-padding-top:130px}}
 
 .teaching>.talk{padding:5px 0 28px;margin-bottom:28px;border-bottom:1px solid var(--line)}.teaching>.talk:last-child{padding-bottom:10px;margin-bottom:0;border-bottom:0}
+
+.research-closing{margin:20px 0 0}
